@@ -16,7 +16,6 @@
 - Navigating from a VM (wks01) to an external site via Edge to confirm full-stack connectivity (DNS, routing, browser)
 
 ## Screenshots
-*(Insert screenshots here - see note below on image uploads)*
 1. fw01 shell ping to champlain.edu
 2. wks01 PowerShell output (whoami, hostname, ping, ipconfig)
 3. wks01 Edge navigation to champlain.edu, with VM window banner visible
