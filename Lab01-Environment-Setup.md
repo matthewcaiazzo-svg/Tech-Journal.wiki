@@ -1,4 +1,4 @@
-# Module X: Firewall & Network Routing Lab
+# Lab01: Firewall & Network Routing Lab
 
 **Class:** SYS-255-01
 **Date:** 2026-08-31
