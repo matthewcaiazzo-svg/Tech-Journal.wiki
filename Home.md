@@ -1,4 +1,9 @@
 # Tech Journal
+
+<details open>
+<summary><strong>SYS-255-01</strong></summary>
+
 - [Overview](SYS-255-01-Overview)
-## SYS-255-01
 - [Lab 1: Environment Setup](Lab01-Environment-Setup)
+
+</details>
