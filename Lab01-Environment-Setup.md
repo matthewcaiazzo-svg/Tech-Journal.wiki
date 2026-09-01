@@ -20,13 +20,13 @@
 <img width="1217" height="258" alt="Screenshot from 2026-08-31 11-15-38" src="https://github.com/user-attachments/assets/2a9bfd24-ac33-405b-9df1-ce7f9dfa761e" />
 
 2. wks01 PowerShell output (whoami, hostname, ping, ipconfig)
-<img width="691" height="646" alt="Screenshot from 2026-08-31 11-40-57" src="https://github.com/user-attachments/assets/33ad2327-faeb-4509-b15d-23f03b1d0096" />
+<img width="650" height="649" alt="Screenshot from 2026-08-31 22-22-52" src="https://github.com/user-attachments/assets/2b4b5707-f59d-4df6-a955-ce2d3c0f1ffc" />
 
 3. wks01 Edge navigation to champlain.edu, with VM window banner visible
 <img width="691" height="646" alt="Screenshot from 2026-08-31 11-41-52" src="https://github.com/user-attachments/assets/1c2d3d25-58f7-4e00-866d-7bab25f2f976" />
 
 4. wks01 tracert to champlain.edu, hops 1-3
-<img width="620" height="254" alt="Screenshot from 2026-08-31 11-44-11" src="https://github.com/user-attachments/assets/fbdacfa0-e6e0-48b6-8361-ceb3ed4226a3" />
+<img width="586" height="229" alt="Screenshot from 2026-08-31 22-26-03" src="https://github.com/user-attachments/assets/eb50296c-3420-4414-8a29-ac404b93111a" />
 
 
 ## What I Learned
