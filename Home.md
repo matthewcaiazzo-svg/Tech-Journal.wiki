@@ -7,4 +7,5 @@
 - [Lab 01: Environment Setup](Lab01-Environment-Setup)
 - [Lab 02: DNS + ADDS Role](Lab02-DNS+ADDS-Role)
 - [Lab 03: Linux](Lab03-Linux)
+- [Lab 04: DHCP](Lab04-DHCP)
 </details>
