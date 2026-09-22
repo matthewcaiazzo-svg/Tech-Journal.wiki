@@ -9,4 +9,5 @@
 - [Lab 03: Linux](Lab03-Linux)
 - [Lab 04: DHCP](Lab04-DHCP)
 - [Securing SSH from root logon](SSH-no-root)
+- [File Permissions](File-Permissions)
 </details>
