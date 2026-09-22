@@ -1,0 +1,1 @@
+To create groups, use groupadd. To add users to groups, use usermod -aG. To change the owner or group of a file, use chown. To set permissions, use chmod to manage rwx (read, write, execute) for three categories: user, group, and others. For example, chmod 640 gives the owner read and write access, the group read-only access, and others no access.
