@@ -10,4 +10,5 @@
 - [Lab 04: DHCP](Lab04-DHCP)
 - [Securing SSH from root logon](SSH-no-root)
 - [File Permissions](File-Permissions)
+- [Lab 05: ADDS](ADDS)
 </details>
